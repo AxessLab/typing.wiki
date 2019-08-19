@@ -1,6 +1,6 @@
 # Welcome to Typing in the dark!
 
-Most keyboard practicing tools are visual and not accessible to the visually impaired, even though they need keyboard practice more than most users! This repository hosts an accessible keyboard practicing tool.
+Most keyboard practicing tools are visual and not accessible to people with visual impairments, even though they need keyboard practice more than most users! This repository hosts an accessible keyboard practicing tool.
 
 # Contributions
 
